@@ -1,0 +1,1 @@
+# MangaPure.github.io
